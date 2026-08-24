@@ -1,1 +1,0 @@
-# assistive-for-physically-challenged
